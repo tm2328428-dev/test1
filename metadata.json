@@ -1,0 +1,6 @@
+{
+  "name": "Студия перманентного макияжа Elegance",
+  "description": "Студия перманентного макияжа, татуажа и лазерной эпиляции",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
